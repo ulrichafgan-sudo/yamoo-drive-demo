@@ -1,7 +1,7 @@
 {
-  "name": "YAMOO DRIVE, location de véhicules avec chauffeur",
+  "name": "YAMOO DRIVE, location de véhicules avec ou sans chauffeur",
   "short_name": "YAMOO DRIVE",
-  "description": "Location de véhicules avec chauffeur à Douala.",
+  "description": "Location de véhicules avec ou sans chauffeur à Douala.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

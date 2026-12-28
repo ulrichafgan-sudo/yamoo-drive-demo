@@ -1,6 +1,6 @@
 // Modèle du service worker : vite.config.ts remplit la liste des fichiers et la version.
-const VERSION = "yamoo-de779a054385"
-const FILES = ["./","./manifest.webmanifest","./icon.svg","./img/voiture-bleue.webp","./img/roue-bleue.webp","./img/voiture-blanche.webp","./img/roue-blanche.webp","./img/route.webp","./assets/index-CZ7Kz7ZS.js","./assets/index-D9Qs9d8u.css","./assets/mona-sans-latin-wdth-normal-DK-4eQ1f.woff2"]
+const VERSION = "yamoo-88479ffb9d1b"
+const FILES = ["./","./manifest.webmanifest","./icon.svg","./img/voiture-bleue.webp","./img/roue-bleue.webp","./img/voiture-blanche.webp","./img/roue-blanche.webp","./img/route.webp","./assets/index-DFTxzr7b.js","./assets/index-B0uS3dQZ.css","./assets/mona-sans-latin-wdth-normal-DK-4eQ1f.woff2"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()))
